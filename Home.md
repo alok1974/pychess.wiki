@@ -2,12 +2,6 @@
 
 The game of Chess in python
 
-![Demo](pychess.gif)
-
-## Demo
-
-[![Demo](demo.gif)](https://youtu.be/sE_knceX_E4)
-
 ## Installation
 
 You can use one of the following two options
